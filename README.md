@@ -35,5 +35,4 @@ Atnaujinta: 2026-12-07
 
 ## Laukiama
 
-- Klubui reikia patikrinti galandimo paslaugų sąrašą.
 - Peržiūra tęsiasi: nauji temų pažymėjimai papildys žinyną.
