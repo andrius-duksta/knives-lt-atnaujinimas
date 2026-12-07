@@ -13,7 +13,7 @@ Atnaujinta: 2026-12-07
 - ✅ Forumo atnaujinimas bandomojoje aplinkoje, kartu su Tapatalk programėle
 - ✅ Naujos svetainės planas patvirtintas
 - ⏳ Svetainės kūrimas: puslapiai, naujienos, žinyno vadovai ir narių galerijos jau perkelti į bandomąją svetainę; senieji adresai nukreipiami į naujus; parašyti 24 žinyno puslapiai iš forumo temų
-- ⬜ Bandymas Hostinger serveryje
+- ⏳ Bandymas Hostinger serveryje: svetainė ir forumas keliami į bandomąjį adresą, matomą tik klubo vadovui ir pirmininkui
 - ⬜ Perkėlimas į Hostinger
 - ⬜ El. pašto perkėlimas ir senų paslaugų atsisakymas
 
@@ -31,9 +31,10 @@ Atnaujinta: 2026-12-07
 - Bus vienas trumpas puslapis anglų kalba, puslapis rusų kalba nebebus.
 - Galerijų nuotraukos, kurių failų nebeliko, bus atkuriamos po perkėlimo, paprašius autorių originalų.
 - Žinynas kuriamas jau dabar. Temos iš forumo pašalinamos tik tada, kai jas patvirtina pirmininkas arba klubo vadovas.
+- Perėjimo eiga: klubo vadovas ir pirmininkas peržiūri ir taiso naują svetainę bandomuoju adresu. Kai ji bus paruošta, forume bus paskelbta perėjimo diena ir valanda. Tą valandą senasis forumas bus uždarytas, jo naujausi duomenys perkelti, ir knives.lt ims rodyti naują svetainę. El. paštas kol kas lieka ten, kur yra.
 - Senojo forumo (2009–2014) temos, kurios 2014 m. nebuvo perkeltos į dabartinį forumą, bus forumo archyve, užrakintos. Klubo ir narių temos liks matomos tik jiems.
 
 ## Laukiama
 
 - Peržiūra tęsiasi: nauji temų pažymėjimai papildys žinyną.
-- Žinyno puslapius iš forumo temų patikrins klubo ekspertas.
+- Žinyno puslapius iš forumo temų pirmininkas patikrins bandomojoje svetainėje.
