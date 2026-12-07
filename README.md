@@ -12,7 +12,7 @@ Atnaujinta: 2026-12-07
 - ✅ Forumo temų atranka žinynui: žinynas kuriamas pagal jau pažymėtas temas, vėlesni pažymėjimai jį papildys
 - ✅ Forumo atnaujinimas bandomojoje aplinkoje, kartu su Tapatalk programėle
 - ✅ Naujos svetainės planas patvirtintas
-- ⏳ Svetainės kūrimas: puslapiai, naujienos, žinyno vadovai ir narių galerijos jau perkelti į bandomąją svetainę; senieji adresai nukreipiami į naujus; parašyti 24 žinyno puslapiai iš forumo temų; kitų svetainių brėžiniai žinyne pakeisti savais
+- ⏳ Svetainės kūrimas: puslapiai, naujienos, žinyno vadovai ir narių galerijos jau perkelti į bandomąją svetainę; senieji adresai nukreipiami į naujus; parašyti 32 žinyno puslapiai iš forumo temų; kitų svetainių brėžiniai žinyne pakeisti savais
 - ⏳ Bandymas Hostinger serveryje: nauja svetainė ir forumas jau veikia bandomuoju adresu, matomu tik klubo vadovui ir pirmininkui; vyksta peržiūra
 - ⏳ Pasiruošimas perėjimui: forumo perkėlimas išbandytas (užtrunka apie 8 minutes), naujas serveris atlaiko kelis kartus didesnį nei įprasta forumo lankytojų srautą, kas naktį daromos atsarginės kopijos, parengtas perėjimo planas, jo scenarijus ir skelbimo forume juodraštis
 - ⬜ Perkėlimas į Hostinger
@@ -23,7 +23,7 @@ Atnaujinta: 2026-12-07
 - Pagrindinis adresas: knives.lt. peilininkai.lt nukreips į knives.lt. Pirmininkas pritarė.
 - Svetainė bus sukurta su WordPress, joje bus žinynas.
 - Svetainė ir forumas persikels į Hostinger. El. paštas bus perkeltas paskutinis; peilininkai.lt el. pašto adresai ir toliau veiks.
-- Dirbtinio intelekto mokymo robotai į svetainę ir forumą nebus įleidžiami: tekstai priklauso jų autoriams. Paieškos sistemos svetainę ir forumą ras kaip ir anksčiau. Forumo nuorodos, pasidalintos Facebook, rodys temos pavadinimą.
+- Dirbtinio intelekto mokymo robotai į svetainę ir forumą nebus įleidžiami: tekstai priklauso jų autoriams. Paieškos sistemos svetainę ir forumą ras kaip ir anksčiau. Forumo nuorodos, pasidalintos Facebook, rodys temos pavadinimą. Forumo skyrių, skirtų tik nariams ir klubui, nematys ir paieškos sistemos.
 - Forumas liks adresu knives.lt/diskusijos/. Senos nuorodos su www veiks ir nuves į tą patį puslapį. Forumas išlaikys savo senąsias žalsvai mėlynas spalvas, Tapatalk liks.
 - Atnaujinto forumo sąsaja bus lietuvių kalba.
 - Į žinyną perkeltos forumo temos bus užrakintos, jų turinys pašalintas iš forumo, liks tik nuoroda į žinyno puslapį. Žinyne bus nurodyti temų autoriai. Nariai apie tai bus informuoti iš anksto. Pirmininkas pritarė.
