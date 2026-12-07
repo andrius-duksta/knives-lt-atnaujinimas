@@ -13,7 +13,7 @@ Atnaujinta: 2026-12-07
 - ✅ Forumo atnaujinimas bandomojoje aplinkoje, kartu su Tapatalk programėle
 - ✅ Naujos svetainės planas patvirtintas
 - ⏳ Svetainės kūrimas: puslapiai, naujienos, žinyno vadovai ir narių galerijos jau perkelti į bandomąją svetainę; senieji adresai nukreipiami į naujus; parašyti 24 žinyno puslapiai iš forumo temų
-- ⏳ Bandymas Hostinger serveryje: svetainė ir forumas keliami į bandomąjį adresą, matomą tik klubo vadovui ir pirmininkui
+- ⏳ Bandymas Hostinger serveryje: nauja svetainė ir forumas jau veikia bandomuoju adresu, matomu tik klubo vadovui ir pirmininkui; vyksta peržiūra
 - ⬜ Perkėlimas į Hostinger
 - ⬜ El. pašto perkėlimas ir senų paslaugų atsisakymas
 
