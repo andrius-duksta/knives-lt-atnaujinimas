@@ -19,15 +19,14 @@ Atnaujinta: 2026-12-07
 
 ## Priimti sprendimai
 
-- Pagrindinis adresas: knives.lt. peilininkai.lt nukreips į knives.lt.
+- Pagrindinis adresas: knives.lt. peilininkai.lt nukreips į knives.lt. Pirmininkas pritarė.
 - Svetainė bus sukurta su WordPress, joje bus žinynas.
 - Svetainė ir forumas persikels į Hostinger. El. paštas bus perkeltas paskutinis.
 - Forumas liks adresu knives.lt/diskusijos/. Jis naudos įprastą phpBB stilių, Tapatalk liks.
 - Atnaujinto forumo sąsaja bus lietuvių kalba.
-- Į žinyną perkeltos forumo temos bus užrakintos, jų turinys pašalintas iš forumo, liks tik nuoroda į žinyno puslapį. Žinyne bus nurodyti temų autoriai. Nariai apie tai bus informuoti iš anksto.
+- Į žinyną perkeltos forumo temos bus užrakintos, jų turinys pašalintas iš forumo, liks tik nuoroda į žinyno puslapį. Žinyne bus nurodyti temų autoriai. Nariai apie tai bus informuoti iš anksto. Pirmininkas pritarė.
 - Narių galerijos bus perkeltos į naują svetainę, nurodant autorius.
 
 ## Laukiama
 
-- Pirmininko pritarimo dėl pagrindinio adreso ir forumo temų perkėlimo į žinyną.
-- Klubo narių peržiūros: kurios forumo temos tinka žinynui. Nuorodą į peržiūros puslapį išsiųs Andrius.
+- Klubo narių peržiūros: kurios forumo temos tinka žinynui. Peržiūra vyksta.
