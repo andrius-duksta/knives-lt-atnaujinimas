@@ -6,11 +6,11 @@ Atnaujinta: 2026-12-07
 
 ## Eiga
 
-- ✅ Atsarginės kopijos ir bandomoji aplinka
+- ✅ Atsarginės kopijos (saugomos dviejose vietose) ir bandomoji aplinka
 - ✅ Svetainių turinio peržiūra
 - ✅ Hostinger serveris užsakytas ir paruoštas
 - ⏳ Forumo temų atranka žinynui: klubo nariai peržiūri sąrašą
-- ⏳ Forumo atnaujinimas bandomojoje aplinkoje
+- ⏳ Forumo atnaujinimas bandomojoje aplinkoje: beveik baigtas, liko mobiliosios programėlės Tapatalk priedas
 - ⬜ Naujos svetainės planas
 - ⬜ Svetainės kūrimas
 - ⬜ Bandymas Hostinger serveryje
@@ -26,6 +26,7 @@ Atnaujinta: 2026-12-07
 - Atnaujinto forumo sąsaja bus lietuvių kalba.
 - Į žinyną perkeltos forumo temos bus užrakintos, jų turinys pašalintas iš forumo, liks tik nuoroda į žinyno puslapį. Žinyne bus nurodyti temų autoriai. Nariai apie tai bus informuoti iš anksto. Pirmininkas pritarė.
 - Narių galerijos bus perkeltos į naują svetainę, nurodant autorius.
+- Senojo forumo (2009–2014) temos, kurios 2014 m. nebuvo perkeltos į dabartinį forumą, bus forumo archyve, užrakintos. Klubo ir narių temos liks matomos tik jiems.
 
 ## Laukiama
 
