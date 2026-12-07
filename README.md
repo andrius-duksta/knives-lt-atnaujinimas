@@ -37,6 +37,6 @@ Atnaujinta: 2026-12-07
 
 ## Laukiama
 
-- Pirmininko peržiūra ir pritarimas: po jo bus paskelbta perėjimo diena.
+- Pirmininko peržiūra ir pritarimas: po jo bus paskelbta perėjimo diena. Pirmos pastabos – dėl spalvų: forumui ir svetainei pasiūlytos senosios žalsvai mėlynos spalvos.
 - Peržiūra tęsiasi: nauji temų pažymėjimai papildys žinyną.
 - Žinyno puslapius iš forumo temų pirmininkas patikrins bandomojoje svetainėje.
