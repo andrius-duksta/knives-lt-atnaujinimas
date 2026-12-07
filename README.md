@@ -10,8 +10,8 @@ Atnaujinta: 2026-12-07
 - ✅ Svetainių turinio peržiūra
 - ✅ Hostinger serveris užsakytas ir paruoštas
 - ⏳ Forumo temų atranka žinynui: klubo nariai peržiūri sąrašą
-- ⏳ Forumo atnaujinimas bandomojoje aplinkoje: beveik baigtas, liko mobiliosios programėlės Tapatalk priedas
-- ⬜ Naujos svetainės planas
+- ✅ Forumo atnaujinimas bandomojoje aplinkoje, kartu su Tapatalk programėle
+- ⏳ Naujos svetainės planas: pasiūlymas ir pavyzdinė svetainė paruošti, laukiama sprendimo
 - ⬜ Svetainės kūrimas
 - ⬜ Bandymas Hostinger serveryje
 - ⬜ Perkėlimas į Hostinger
@@ -31,3 +31,4 @@ Atnaujinta: 2026-12-07
 ## Laukiama
 
 - Klubo narių peržiūros: kurios forumo temos tinka žinynui. Peržiūra vyksta.
+- Sprendimo dėl naujos svetainės išvaizdos, žinyno sandaros ir redaktorių.
