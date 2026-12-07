@@ -35,5 +35,5 @@ Atnaujinta: 2026-12-07
 
 ## Laukiama
 
-- Keli turinio klausimai klubui: galiojanti klubo nuostatų versija, galandimo paslaugų sąrašas.
+- Klubui reikia patikrinti galandimo paslaugų sąrašą.
 - Peržiūra tęsiasi: nauji temų pažymėjimai papildys žinyną.
