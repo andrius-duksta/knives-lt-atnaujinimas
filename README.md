@@ -12,7 +12,7 @@ Atnaujinta: 2026-12-07
 - ✅ Forumo temų atranka žinynui: žinynas kuriamas pagal jau pažymėtas temas, vėlesni pažymėjimai jį papildys
 - ✅ Forumo atnaujinimas bandomojoje aplinkoje, kartu su Tapatalk programėle
 - ✅ Naujos svetainės planas patvirtintas
-- ⏳ Svetainės kūrimas: puslapiai, naujienos, žinyno vadovai ir narių galerijos jau perkelti į bandomąją svetainę; senieji adresai nukreipiami į naujus; parašyti 32 žinyno puslapiai iš forumo temų; kitų svetainių brėžiniai žinyne pakeisti savais
+- ⏳ Svetainės kūrimas: puslapiai, naujienos, žinyno vadovai ir narių galerijos jau perkelti į bandomąją svetainę; senieji adresai nukreipiami į naujus; parašyti 32 žinyno puslapiai iš forumo temų; kitų svetainių brėžiniai ir lentelės žinyne pakeisti savais, plienų ir abrazyvų lentelės sudarytos iš gamintojų ir standartų duomenų
 - ⏳ Bandymas Hostinger serveryje: nauja svetainė ir forumas jau veikia bandomuoju adresu, matomu tik klubo vadovui ir pirmininkui; vyksta peržiūra
 - ⏳ Pasiruošimas perėjimui: forumo perkėlimas išbandytas (užtrunka apie 8 minutes), naujas serveris atlaiko kelis kartus didesnį nei įprasta forumo lankytojų srautą, kas naktį daromos atsarginės kopijos, parengtas perėjimo planas, jo scenarijus ir skelbimo forume juodraštis
 - ⬜ Perkėlimas į Hostinger
