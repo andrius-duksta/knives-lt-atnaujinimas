@@ -14,7 +14,7 @@ Atnaujinta: 2026-12-07
 - ✅ Naujos svetainės planas patvirtintas
 - ⏳ Svetainės kūrimas: puslapiai, naujienos, žinyno vadovai ir narių galerijos jau perkelti į bandomąją svetainę; senieji adresai nukreipiami į naujus; parašyti 24 žinyno puslapiai iš forumo temų; kitų svetainių brėžiniai žinyne pakeisti savais
 - ⏳ Bandymas Hostinger serveryje: nauja svetainė ir forumas jau veikia bandomuoju adresu, matomu tik klubo vadovui ir pirmininkui; vyksta peržiūra
-- ⏳ Pasiruošimas perėjimui: forumo perkėlimas išbandytas (užtrunka apie 8 minutes), kas naktį daromos atsarginės kopijos, parengtas perėjimo planas, jo scenarijus ir skelbimo forume juodraštis
+- ⏳ Pasiruošimas perėjimui: forumo perkėlimas išbandytas (užtrunka apie 8 minutes), naujas serveris atlaiko kelis kartus didesnį nei įprasta forumo lankytojų srautą, kas naktį daromos atsarginės kopijos, parengtas perėjimo planas, jo scenarijus ir skelbimo forume juodraštis
 - ⬜ Perkėlimas į Hostinger
 - ⬜ El. pašto perkėlimas ir senų paslaugų atsisakymas
 
@@ -37,6 +37,7 @@ Atnaujinta: 2026-12-07
 
 ## Laukiama
 
+- Klubo vadovo sprendimas dėl trumpos pertraukos perėjimo metu, kol naujame serveryje įsigalios saugaus ryšio (https) sertifikatas.
 - Pirmininko peržiūra ir pritarimas: po jo bus paskelbta perėjimo diena.
 - Peržiūra tęsiasi: nauji temų pažymėjimai papildys žinyną.
 - Žinyno puslapius iš forumo temų pirmininkas patikrins bandomojoje svetainėje.
