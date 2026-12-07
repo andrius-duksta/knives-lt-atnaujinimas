@@ -8,10 +8,11 @@ Atnaujinta: 2026-12-07
 
 - ✅ Atsarginės kopijos ir bandomoji aplinka
 - ✅ Svetainių turinio peržiūra
-- ⏳ Forumo temų atranka žinynui: laukia klubo peržiūros
+- ✅ Hostinger serveris užsakytas ir paruoštas
+- ⏳ Forumo temų atranka žinynui: klubo nariai peržiūri sąrašą
+- ⏳ Forumo atnaujinimas bandomojoje aplinkoje
 - ⬜ Naujos svetainės planas
 - ⬜ Svetainės kūrimas
-- ⬜ Forumo atnaujinimas
 - ⬜ Bandymas Hostinger serveryje
 - ⬜ Perkėlimas į Hostinger
 - ⬜ El. pašto perkėlimas ir senų paslaugų atsisakymas
@@ -28,5 +29,4 @@ Atnaujinta: 2026-12-07
 ## Laukiama
 
 - Pirmininko pritarimo dėl pagrindinio adreso ir forumo temų perkėlimo į žinyną.
-- Klubo peržiūros: kurios forumo temos tinka žinynui.
-- Hostinger plano užsakymo.
+- Klubo narių peržiūros: kurios forumo temos tinka žinynui. Nuorodą į peržiūros puslapį išsiųs Andrius.
