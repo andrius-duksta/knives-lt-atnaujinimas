@@ -24,7 +24,7 @@ Atnaujinta: 2026-12-07
 - Svetainė ir forumas persikels į Hostinger. El. paštas bus perkeltas paskutinis.
 - Forumas liks adresu knives.lt/diskusijos/. Jis naudos įprastą phpBB stilių, Tapatalk liks.
 - Atnaujinto forumo sąsaja bus lietuvių kalba.
-- Į žinyną perkeltos forumo temos nebus ištrintos: jos bus užrakintos, o jose liks nuoroda į žinyną.
+- Į žinyną perkeltos forumo temos bus užrakintos, jų turinys pašalintas iš forumo, liks tik nuoroda į žinyno puslapį. Žinyne bus nurodyti temų autoriai. Nariai apie tai bus informuoti iš anksto.
 - Narių galerijos bus perkeltos į naują svetainę, nurodant autorius.
 
 ## Laukiama
