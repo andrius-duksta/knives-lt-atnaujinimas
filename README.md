@@ -9,10 +9,10 @@ Atnaujinta: 2026-12-07
 - ✅ Atsarginės kopijos (saugomos dviejose vietose) ir bandomoji aplinka
 - ✅ Svetainių turinio peržiūra
 - ✅ Hostinger serveris užsakytas ir paruoštas
-- ⏳ Forumo temų atranka žinynui: klubo nariai peržiūri sąrašą
+- ✅ Forumo temų atranka žinynui: žinynas kuriamas pagal jau pažymėtas temas, vėlesni pažymėjimai jį papildys
 - ✅ Forumo atnaujinimas bandomojoje aplinkoje, kartu su Tapatalk programėle
-- ⏳ Naujos svetainės planas: pasiūlymas ir pavyzdinė svetainė paruošti, laukiama sprendimo
-- ⬜ Svetainės kūrimas
+- ✅ Naujos svetainės planas patvirtintas
+- ⏳ Svetainės kūrimas: pradėtas
 - ⬜ Bandymas Hostinger serveryje
 - ⬜ Perkėlimas į Hostinger
 - ⬜ El. pašto perkėlimas ir senų paslaugų atsisakymas
@@ -26,9 +26,11 @@ Atnaujinta: 2026-12-07
 - Atnaujinto forumo sąsaja bus lietuvių kalba.
 - Į žinyną perkeltos forumo temos bus užrakintos, jų turinys pašalintas iš forumo, liks tik nuoroda į žinyno puslapį. Žinyne bus nurodyti temų autoriai. Nariai apie tai bus informuoti iš anksto. Pirmininkas pritarė.
 - Narių galerijos bus perkeltos į naują svetainę, nurodant autorius.
+- Naujos svetainės išvaizda ir žinyno sandara patvirtintos.
+- Žinynas kuriamas jau dabar. Temos iš forumo pašalinamos tik tada, kai jas patvirtina pirmininkas arba klubo vadovas.
 - Senojo forumo (2009–2014) temos, kurios 2014 m. nebuvo perkeltos į dabartinį forumą, bus forumo archyve, užrakintos. Klubo ir narių temos liks matomos tik jiems.
 
 ## Laukiama
 
-- Klubo narių peržiūros: kurios forumo temos tinka žinynui. Peržiūra vyksta.
-- Sprendimo dėl naujos svetainės išvaizdos, žinyno sandaros ir redaktorių.
+- Kas bus svetainės redaktoriai ir atsarginis administratorius.
+- Peržiūra tęsiasi: nauji temų pažymėjimai papildys žinyną.
