@@ -23,7 +23,7 @@ Atnaujinta: 2026-12-07
 - Pagrindinis adresas: knives.lt. peilininkai.lt nukreips į knives.lt. Pirmininkas pritarė.
 - Svetainė bus sukurta su WordPress, joje bus žinynas.
 - Svetainė ir forumas persikels į Hostinger. El. paštas bus perkeltas paskutinis; peilininkai.lt el. pašto adresai ir toliau veiks.
-- Forumas liks adresu knives.lt/diskusijos/. Senos nuorodos su www veiks ir nuves į tą patį puslapį. Forumas naudos įprastą phpBB stilių, Tapatalk liks.
+- Forumas liks adresu knives.lt/diskusijos/. Senos nuorodos su www veiks ir nuves į tą patį puslapį. Forumas išlaikys savo senąsias žalsvai mėlynas spalvas, Tapatalk liks.
 - Atnaujinto forumo sąsaja bus lietuvių kalba.
 - Į žinyną perkeltos forumo temos bus užrakintos, jų turinys pašalintas iš forumo, liks tik nuoroda į žinyno puslapį. Žinyne bus nurodyti temų autoriai. Nariai apie tai bus informuoti iš anksto. Pirmininkas pritarė.
 - Narių galerijos bus perkeltos į naują svetainę, nurodant autorius.
@@ -37,6 +37,6 @@ Atnaujinta: 2026-12-07
 
 ## Laukiama
 
-- Pirmininko peržiūra ir pritarimas: po jo bus paskelbta perėjimo diena. Pirmos pastabos – dėl spalvų: forumui ir svetainei pasiūlytos senosios žalsvai mėlynos spalvos.
+- Pirmininko peržiūra ir pritarimas: po jo bus paskelbta perėjimo diena. Pirmos pastabos dėl spalvų jau įgyvendintos: forumas ir svetainė – asociacijos žalsvai mėlynomis spalvomis.
 - Peržiūra tęsiasi: nauji temų pažymėjimai papildys žinyną.
 - Žinyno puslapius iš forumo temų pirmininkas patikrins bandomojoje svetainėje.
