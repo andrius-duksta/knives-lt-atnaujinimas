@@ -13,7 +13,7 @@ Atnaujinta: 2026-12-08
 - ✅ Forumo atnaujinimas bandomojoje aplinkoje, kartu su Tapatalk programėle
 - ✅ Naujos svetainės planas patvirtintas
 - ⏳ Svetainės kūrimas: puslapiai, naujienos, žinyno vadovai ir narių galerijos jau perkelti į bandomąją svetainę; senieji adresai nukreipiami į naujus; parašyti 45 žinyno puslapiai iš forumo temų, tarp jų 13 peilių gamintojų aprašymų; visoms nuotraukoms parašyti aprašymai; kitų svetainių brėžiniai ir lentelės žinyne pakeisti savais, plienų ir abrazyvų lentelės sudarytos iš gamintojų ir standartų duomenų
-- ⏳ Bandymas Hostinger serveryje: nauja svetainė ir forumas jau veikia bandomuoju adresu, matomu tik klubo vadovui ir pirmininkui. Atlikta išsami visų puslapių peržiūra: pataisyta beveik 1 200 rašybos, kalbos ir faktų klaidų, forumo temose su daug nuotraukų jos dabar įkeliamos patikimai; abejotini atvejai perduoti klubo vadovui ir pirmininkui
+- ⏳ Bandymas Hostinger serveryje: nauja svetainė ir forumas jau veikia bandomuoju adresu, matomu tik klubo vadovui ir pirmininkui. Atlikta išsami visų puslapių peržiūra: pataisyta beveik 1 200 rašybos, kalbos ir faktų klaidų, forumo temose su daug nuotraukų jos dabar įkeliamos patikimai; abejotini atvejai, kuriems buvo pasiūlytas sprendimas, patvirtinti ir įgyvendinti, likę klausimai perduoti klubo vadovui ir pirmininkui
 - ⏳ Pasiruošimas perėjimui: forumo perkėlimas išbandytas (užtrunka apie 8 minutes), naujas serveris atlaiko kelis kartus didesnį nei įprasta forumo lankytojų srautą, kas naktį daromos duomenų ir įkeltų failų atsarginės kopijos (jų atkūrimas išbandytas), parengta kasdienė svetainės būklės ataskaita, parengtas perėjimo planas, jo scenarijus ir skelbimo forume juodraštis
 - ⬜ Perkėlimas į Hostinger
 - ⬜ El. pašto perkėlimas ir senų paslaugų atsisakymas
@@ -35,10 +35,14 @@ Atnaujinta: 2026-12-08
 - Žinynas kuriamas jau dabar. Temos iš forumo pašalinamos tik tada, kai jas patvirtina pirmininkas arba klubo vadovas.
 - Perėjimo eiga: klubo vadovas ir pirmininkas peržiūri ir taiso naują svetainę bandomuoju adresu. Kai ji bus paruošta, forume bus paskelbta perėjimo diena ir valanda. Tą valandą senasis forumas bus uždarytas, jo naujausi duomenys perkelti, ir knives.lt ims rodyti naują svetainę. El. paštas kol kas lieka ten, kur yra. Perėjimo metu svetainė ir forumas gali būti nepasiekiami iki dviejų valandų, kol naujame serveryje įsigalios saugaus ryšio (https) sertifikatas.
 - Senojo forumo (2009–2014) temos, kurios 2014 m. nebuvo perkeltos į dabartinį forumą, bus forumo archyve, užrakintos. Klubo ir narių temos liks matomos tik jiems.
+- Senuose svetainės įrašuose nebeskelbiami asmenų telefonai ir el. pašto adresai, forumo archyve jie paslėpti. Meistrų sąraše nurodomi slapyvardžiai, pavardės – tik su sutikimu. Galandimo paslaugų sąrašas paslėptas, kol jame esantys patvirtins savo duomenis.
+- Narių galerijose autoriumi nurodomas pats narys; parašyta, jei dalis senų nuotraukų neišliko.
+- Forumas vadinsis „Peilininkų forumas“. Klubo stojimo prašyme nebeprašoma asmens kodo.
 
 ## Laukiama
 
 - Pirmininko peržiūra ir pritarimas: po jo bus paskelbta perėjimo diena. Pirmos pastabos dėl spalvų jau įgyvendintos: forumas ir svetainė – asociacijos žalsvai mėlynomis spalvomis.
 - Peržiūra tęsiasi: nauji temų pažymėjimai papildys žinyną.
 - Žinyno puslapius iš forumo temų pirmininkas patikrins bandomojoje svetainėje.
-- Klubo vadovo ir pirmininko sprendimai dėl peržiūros abejonių: senų įrašų asmens duomenys, kontaktinis el. paštas, privatumo politika, teisės tekstų aktualumas, galerijų autorių nurodymas.
+- Klubo vadovo ir pirmininko atsakymai į likusius peržiūros klausimus: kontaktinis el. paštas, teisės tekstų aktualumas, perspausdintų straipsnių šaltiniai.
+- Valdybai parengtas trumpos naujos privatumo politikos projektas; iki jos patvirtinimo galioja 2019 m. politika.
