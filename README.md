@@ -44,5 +44,5 @@ Atnaujinta: 2026-12-08
 - Pirmininko peržiūra ir pritarimas: po jo bus paskelbta perėjimo diena. Pirmos pastabos dėl spalvų jau įgyvendintos: forumas ir svetainė – asociacijos žalsvai mėlynomis spalvomis.
 - Peržiūra tęsiasi: nauji temų pažymėjimai papildys žinyną.
 - Žinyno puslapius iš forumo temų pirmininkas patikrins bandomojoje svetainėje.
-- Klubo vadovo ir pirmininko atsakymai į likusius peržiūros klausimus: kontaktinis el. paštas, teisės tekstų aktualumas, perspausdintų straipsnių šaltiniai.
+- Pirmininko atsakymai į likusius peržiūros klausimus (kontaktinis el. paštas, teisės tekstų aktualumas, perspausdintų straipsnių šaltiniai ir kt.): visi klausimai surinkti į vieną dokumentą, atsakyti galima ir internetu bandomojoje svetainėje.
 - Valdybai parengtas trumpos naujos privatumo politikos projektas; iki jos patvirtinimo galioja 2019 m. politika.
