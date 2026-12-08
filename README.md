@@ -13,7 +13,7 @@ Atnaujinta: 2026-12-08
 - ✅ Forumo atnaujinimas bandomojoje aplinkoje, kartu su Tapatalk programėle
 - ✅ Naujos svetainės planas patvirtintas
 - ⏳ Svetainės kūrimas: puslapiai, naujienos, žinyno vadovai ir narių galerijos jau perkelti į bandomąją svetainę; senieji adresai nukreipiami į naujus; parašyti 45 žinyno puslapiai iš forumo temų, tarp jų 13 peilių gamintojų aprašymų; visoms nuotraukoms parašyti aprašymai; kitų svetainių brėžiniai ir lentelės žinyne pakeisti savais, plienų ir abrazyvų lentelės sudarytos iš gamintojų ir standartų duomenų
-- ⏳ Bandymas Hostinger serveryje: nauja svetainė ir forumas jau veikia bandomuoju adresu, matomu tik klubo vadovui ir pirmininkui; vyksta peržiūra
+- ⏳ Bandymas Hostinger serveryje: nauja svetainė ir forumas jau veikia bandomuoju adresu, matomu tik klubo vadovui ir pirmininkui. Atlikta išsami visų puslapių peržiūra: pataisyta beveik 1 200 rašybos, kalbos ir faktų klaidų, forumo temose su daug nuotraukų jos dabar įkeliamos patikimai; abejotini atvejai perduoti klubo vadovui ir pirmininkui
 - ⏳ Pasiruošimas perėjimui: forumo perkėlimas išbandytas (užtrunka apie 8 minutes), naujas serveris atlaiko kelis kartus didesnį nei įprasta forumo lankytojų srautą, kas naktį daromos duomenų ir įkeltų failų atsarginės kopijos (jų atkūrimas išbandytas), parengta kasdienė svetainės būklės ataskaita, parengtas perėjimo planas, jo scenarijus ir skelbimo forume juodraštis
 - ⬜ Perkėlimas į Hostinger
 - ⬜ El. pašto perkėlimas ir senų paslaugų atsisakymas
@@ -41,3 +41,4 @@ Atnaujinta: 2026-12-08
 - Pirmininko peržiūra ir pritarimas: po jo bus paskelbta perėjimo diena. Pirmos pastabos dėl spalvų jau įgyvendintos: forumas ir svetainė – asociacijos žalsvai mėlynomis spalvomis.
 - Peržiūra tęsiasi: nauji temų pažymėjimai papildys žinyną.
 - Žinyno puslapius iš forumo temų pirmininkas patikrins bandomojoje svetainėje.
+- Klubo vadovo ir pirmininko sprendimai dėl peržiūros abejonių: senų įrašų asmens duomenys, kontaktinis el. paštas, privatumo politika, teisės tekstų aktualumas, galerijų autorių nurodymas.
