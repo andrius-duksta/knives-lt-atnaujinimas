@@ -44,6 +44,6 @@ Atnaujinta: 2026-12-16
 - Pirmininko peržiūra ir pritarimas: po jo bus paskelbta perėjimo diena. Pastabos dėl spalvų įgyvendintos: svetainė ir forumas dabar atitinka asociacijos stiliaus knygą (spalvos, asociacijos ir klubo logotipai, asociacijos ženkliukas naršyklės kortelėje).
 - Peržiūra tęsiasi: nauji temų pažymėjimai kas vakarą perkeliami į žinyną, o temos, iš kurių puslapiai jau paskelbti, iš peržiūros sąrašo išimamos.
 - Žinyno puslapius iš forumo temų pirmininkas patikrins bandomojoje svetainėje.
-- Pirmininko atsakymai į likusius peržiūros klausimus (teisės tekstų aktualumas, perspausdintų straipsnių šaltiniai ir kt.; pirmieji šeši atsakymai jau pritaikyti svetainėje): visi klausimai surinkti į vieną dokumentą, atsakyti galima ir internetu bandomojoje svetainėje.
+- Pirmininko atsakymai į likusius peržiūros klausimus (teisės tekstų aktualumas, perspausdintų straipsnių šaltiniai ir kt.; dauguma iki šiol gautų atsakymų jau pritaikyta svetainėje): visi klausimai surinkti į vieną dokumentą, atsakyti galima ir internetu bandomojoje svetainėje.
 - Valdybai parengtas trumpos naujos privatumo politikos projektas; iki jos patvirtinimo galioja 2019 m. politika.
 - Meistrai, kurių slapyvardžio ar prekės ženklo nežinome, bus paklausti klubo Facebook grupėje ar forume, kaip juos įrašyti į sąrašą.
