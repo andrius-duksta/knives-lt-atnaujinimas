@@ -36,7 +36,7 @@ Atnaujinta: 2026-12-16
 - Perėjimo eiga: klubo vadovas ir pirmininkas peržiūri ir taiso naują svetainę bandomuoju adresu. Kai ji bus paruošta, forume bus paskelbta perėjimo diena ir valanda. Tą valandą senasis forumas bus uždarytas, jo naujausi duomenys perkelti, ir knives.lt ims rodyti naują svetainę. El. paštas kol kas lieka ten, kur yra. Perėjimo metu svetainė ir forumas gali būti nepasiekiami iki dviejų valandų, kol naujame serveryje įsigalios saugaus ryšio (https) sertifikatas.
 - Senojo forumo (2009–2014) temos, kurios 2014 m. nebuvo perkeltos į dabartinį forumą, bus forumo archyve, užrakintos. Klubo ir narių temos liks matomos tik jiems.
 - Senuose svetainės įrašuose nebeskelbiami asmenų telefonai ir el. pašto adresai, forumo archyve jie paslėpti. Meistrų sąraše nurodomi slapyvardžiai, pavardės – tik su sutikimu. Galandimo paslaugų sąrašas paslėptas, kol jame esantys patvirtins savo duomenis.
-- Narių galerijose autoriumi nurodomas pats narys; parašyta, jei dalis senų nuotraukų neišliko. Meistrų galerijose pirmos rodomos naujausios nuotraukos.
+- Narių galerijose autoriumi nurodomas pats narys; parašyta, jei dalis senų nuotraukų neišliko. Meistrų galerijose pirmos rodomos naujausios nuotraukos. Visas nuotraukos aprašymas pasirodo užvedus pelę, o telefone – padidinus nuotrauką.
 - Forumas vadinsis „Peilininkų forumas“. Klubo stojimo prašyme nebeprašoma asmens kodo.
 
 ## Laukiama
