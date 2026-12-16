@@ -45,5 +45,5 @@ Atnaujinta: 2026-12-16
 - Peržiūra tęsiasi: nauji temų pažymėjimai kas vakarą perkeliami į žinyną, o temos, iš kurių puslapiai jau paskelbti, iš peržiūros sąrašo išimamos.
 - Žinyno puslapius iš forumo temų pirmininkas patikrins bandomojoje svetainėje.
 - Pirmininko atsakymai į likusius peržiūros klausimus (teisės tekstų aktualumas, perspausdintų straipsnių šaltiniai ir kt.; dauguma iki šiol gautų atsakymų jau pritaikyta svetainėje): visi klausimai surinkti į vieną dokumentą, atsakyti galima ir internetu bandomojoje svetainėje.
-- Valdybai parengtas trumpos naujos privatumo politikos projektas; iki jos patvirtinimo galioja 2019 m. politika.
+- Parengtas trumpos naujos privatumo politikos projektas, jį tvirtina asociacijos pirmininkas; iki patvirtinimo galioja 2019 m. politika.
 - Meistrai, kurių slapyvardžio ar prekės ženklo nežinome, bus paklausti klubo Facebook grupėje ar forume, kaip juos įrašyti į sąrašą.
