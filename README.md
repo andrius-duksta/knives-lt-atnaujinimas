@@ -9,7 +9,7 @@ Atnaujinta: 2026-12-17
 - ✅ Atsarginės kopijos (saugomos dviejose vietose) ir bandomoji aplinka
 - ✅ Svetainių turinio peržiūra
 - ✅ Hostinger serveris užsakytas ir paruoštas
-- ✅ Forumo temų atranka žinynui: žinynas kuriamas pagal jau pažymėtas temas, vėlesni pažymėjimai jį papildys
+- ✅ Forumo temų atranka žinynui: baigta 2026-12-17, visos temos peržiūrėtos
 - ✅ Forumo atnaujinimas bandomojoje aplinkoje, kartu su Tapatalk programėle
 - ✅ Naujos svetainės planas patvirtintas
 - ⏳ Svetainės kūrimas: puslapiai, naujienos, žinyno vadovai ir narių galerijos perkelti į bandomąją svetainę, senieji adresai nukreipiami į naujus. Iš forumo temų parašyti 63 žinyno puslapiai, tarp jų 29 peilių gamintojų aprašymai ir Lietuvos peilininkų sąrašas (71 meistras). Gamintojai svetainėje turi atskirą skyrių, jo meniu rasite ir narių galerijas. Visoms nuotraukoms parašyti aprašymai, kitų svetainių brėžiniai ir lentelės pakeisti savais, ilgi puslapiai turi turinį ir sutraukiamus skyrius. Forumo narių slapyvardžiai žinyne pažymėti, kad skaitytojas jų nepalaikytų rašybos klaidomis. Dvidešimt devyni žinyno vadovai (plieno terminis apdorojimas, galandimas, peilių plienai, peilių gamybos medžiagos, mediena rankenoms, geležtės apdaila, žaizdrai ir grūdinimo krosnelės, kalimas ir kaltiniai peiliai, damasko plienas, rankenų gamyba, peilių priežiūra ir laikymas, pirmasis peilis, peilių mitai ir pramanai, odinės makštys, dirbtuvių įranga, peilių bandymai, darbų sauga dirbtuvėje, kydex makštys, kirviai, baltų kertpeilis, lenktinių peilių gamyba, skustuvai, skiltuvai, gamyklinių peilių perdarymas, medžiokliniai, turistiniai ir išgyvenimo peiliai, daugiafunkciniai peiliai ir multiįrankiai, peilių atpažinimas ir padirbiniai, kasdienis nešiojimas, pypkorių peiliai) parašyti iš naujo pagal vadovėlius, standartus ir gamintojų duomenis. Forumo narių patirtis juose pateikta atskiruose rėmeliuose, o ankstesni tekstai išsaugoti. Taip pat parašytas naujas puslapis „Lenktiniai peiliai“ (užraktai, atidarymo būdai, peteliškės) pagal gamintojų duomenis ir patentus. Gruodžio 16 d. perskaityti visi iš forumo temų parašyti žinyno puslapiai ir pataisytos kalbos klaidos.
@@ -42,7 +42,6 @@ Atnaujinta: 2026-12-17
 ## Laukiama
 
 - Pirmininko peržiūra ir pritarimas: po jo bus paskelbta perėjimo diena. Pastabos dėl spalvų įgyvendintos: svetainė ir forumas dabar atitinka asociacijos stiliaus knygą (spalvos, asociacijos ir klubo logotipai, asociacijos ženkliukas naršyklės kortelėje).
-- Peržiūra tęsiasi: nauji temų pažymėjimai kas vakarą perkeliami į žinyną, o temos, iš kurių puslapiai jau paskelbti, iš peržiūros sąrašo išimamos.
 - Žinyno puslapius iš forumo temų pirmininkas patikrins bandomojoje svetainėje.
 - Pirmininko atsakymai į likusius peržiūros klausimus (teisės tekstų aktualumas, perspausdintų straipsnių šaltiniai ir kt.; dauguma iki šiol gautų atsakymų jau pritaikyta svetainėje): visi klausimai surinkti į vieną dokumentą, atsakyti galima ir internetu bandomojoje svetainėje.
 - Parengtas trumpos naujos privatumo politikos projektas, jį tvirtina asociacijos pirmininkas; iki patvirtinimo galioja 2019 m. politika.
