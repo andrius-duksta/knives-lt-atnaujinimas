@@ -1,6 +1,6 @@
 # knives.lt atnaujinimas
 
-Atnaujinta: 2026-12-17
+Atnaujinta: 2026-12-18
 
 **Tikslas:** viena nauja, lengvai prižiūrima svetainė knives.lt su žinynu ir atnaujintas forumas. peilininkai.lt nukreips į knives.lt.
 
@@ -24,7 +24,7 @@ Atnaujinta: 2026-12-17
 - Svetainė bus sukurta su WordPress, joje bus žinynas.
 - Svetainė ir forumas persikels į Hostinger. El. paštas bus perkeltas paskutinis; peilininkai.lt el. pašto adresai ir toliau veiks.
 - Dirbtinio intelekto mokymo robotai į svetainę ir forumą nebus įleidžiami: tekstai priklauso jų autoriams. Paieškos sistemos svetainę ir forumą ras kaip ir anksčiau. Forumo nuorodos, pasidalintos Facebook, rodys temos pavadinimą. Forumo skyrių, skirtų tik nariams ir klubui, nematys ir paieškos sistemos. Pirmininkas pritarė.
-- Forumas liks adresu knives.lt/diskusijos/. Senos nuorodos su www veiks ir nuves į tą patį puslapį. Forumas išlaikys savo senąsias žalsvai mėlynas spalvas, Tapatalk liks.
+- Forumas liks adresu knives.lt/diskusijos/. Senos nuorodos su www veiks ir nuves į tą patį puslapį. Forumas išlaikys savo senąsias žalsvai mėlynas spalvas ir įprastą išdėstymą: autoriaus stulpelis kairėje nuo pranešimo, temų sąraše atskiras autoriaus stulpelis. Tapatalk liks.
 - Atnaujinto forumo sąsaja bus lietuvių kalba.
 - Į žinyną perkeltos forumo temos bus užrakintos, jų turinys pašalintas iš forumo, liks tik nuoroda į žinyno puslapį. Žinyne bus nurodyti temų autoriai. Nariai apie tai bus informuoti iš anksto. Pirmininkas pritarė.
 - Narių galerijos bus perkeltos į naują svetainę, nurodant autorius.
