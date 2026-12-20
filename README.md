@@ -1,6 +1,6 @@
 # knives.lt atnaujinimas
 
-Atnaujinta: 2026-12-18
+Atnaujinta: 2026-12-20
 
 **Tikslas:** viena nauja, lengvai prižiūrima svetainė knives.lt su žinynu ir atnaujintas forumas. peilininkai.lt nukreips į knives.lt.
 
@@ -44,6 +44,6 @@ Atnaujinta: 2026-12-18
 
 - Pirmininko peržiūra ir pritarimas: po jo bus paskelbta perėjimo diena. Pastabos dėl spalvų įgyvendintos: svetainė ir forumas dabar atitinka asociacijos stiliaus knygą (spalvos, asociacijos ir klubo logotipai, asociacijos ženkliukas naršyklės kortelėje).
 - Žinyno puslapius iš forumo temų pirmininkas patikrins bandomojoje svetainėje.
-- Pirmininko atsakymai į likusius peržiūros klausimus (teisės tekstų aktualumas, perspausdintų straipsnių šaltiniai ir kt.; dauguma iki šiol gautų atsakymų jau pritaikyta svetainėje): visi klausimai surinkti į vieną dokumentą, atsakyti galima ir internetu bandomojoje svetainėje.
+- Pirmininko atsakymai į likusius peržiūros klausimus: privatumo politikos patvirtinimas, kelios perrinkimo klaidos senuose straipsniuose, galerijos. Liko 4 klausimai. Gruodžio 20 d. gauti atsakymai į 15 klausimų jau pritaikyti svetainėje. Atsakyti galima ir internetu bandomojoje svetainėje.
 - Parengtas trumpos naujos privatumo politikos projektas, jį tvirtina asociacijos pirmininkas; iki patvirtinimo galioja 2019 m. politika.
 - Meistrai, kurių slapyvardžio ar prekės ženklo nežinome, bus paklausti klubo Facebook grupėje ar forume, kaip juos įrašyti į sąrašą.
