@@ -1,6 +1,6 @@
 # knives.lt atnaujinimas
 
-Atnaujinta: 2026-12-23
+Atnaujinta: 2026-12-26
 
 **Tikslas:** viena nauja, lengvai prižiūrima svetainė knives.lt su žinynu ir atnaujintas forumas. peilininkai.lt nukreips į knives.lt.
 
@@ -38,7 +38,7 @@ Atnaujinta: 2026-12-23
 - Senuose svetainės įrašuose nebeskelbiami asmenų telefonai ir el. pašto adresai, forumo archyve jie paslėpti. Meistrų sąraše nurodomi slapyvardžiai, pavardės – tik su sutikimu. Galandimo paslaugų sąrašas rodomas: jame esantys žmonės davė sutikimą.
 - Narių galerijose autoriumi nurodomas pats narys; parašyta, jei dalis senų nuotraukų neišliko. Meistrų galerijose pirmos rodomos naujausios nuotraukos. Visas nuotraukos aprašymas pasirodo užvedus pelę, o telefone – padidinus nuotrauką.
 - Forumo narių IP adresai bus saugomi ne ilgiau kaip 2 metus nuo paskutinio nario prisijungimo. Pirmininkas pritarė.
-- Forumas vadinsis „Peilininkų forumas“. Klubo stojimo prašyme nebeprašoma asmens kodo.
+- Forumas vadinsis „Peilininkų diskusijų forumas“. Klubo stojimo prašyme nebeprašoma asmens kodo.
 
 ## Laukiama
 
